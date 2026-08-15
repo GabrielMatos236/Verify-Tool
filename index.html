@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Validador de Sequências</h1>
+
+        <!-- Bloco GUIA -->
+        <div class="bloco">
+            <h2>Guia</h2>
+            <div id="container-guia" class="inputs-container">
+                <input type="text" placeholder="Digite a sequência original e aperte Enter">
+            </div>
+            <div id="msg-guia" class="msg"></div>
+            <!-- Nova caixinha Raio-X -->
+            <div id="rx-guia" class="raio-x">
+                <h3>🔍 Raio-X</h3>
+                <div class="rx-conteudo"></div>
+            </div>
+        </div>
+
+        <!-- Bloco SENHAS -->
+        <div class="bloco">
+            <h2>Senhas</h2>
+            <div id="container-senha" class="inputs-container">
+                <input type="text" placeholder="Digite a senha original e aperte Enter">
+            </div>
+            <div id="msg-senha" class="msg"></div>
+            <!-- Nova caixinha Raio-X -->
+            <div id="rx-senha" class="raio-x">
+                <h3>🔍 Raio-X</h3>
+                <div class="rx-conteudo"></div>
+            </div>
+        </div>
+
+        <!-- Bloco MATRÍCULA -->
+        <div class="bloco">
+            <h2>Matrícula</h2>
+            <p class="dica">*Apenas letras maiúsculas permitidas</p>
+            <div id="container-matricula" class="inputs-container">
+                <input type="text" placeholder="Digite a matrícula original e aperte Enter">
+            </div>
+            <div id="msg-matricula" class="msg"></div>
+            <!-- Nova caixinha Raio-X -->
+            <div id="rx-matricula" class="raio-x">
+                <h3>🔍 Raio-X</h3>
+                <div class="rx-conteudo"></div>
+            </div>
+        </div>
+
+        <!-- Botão Clear -->
+        <button id="btn-limpar" class="btn-limpar">Limpar</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
